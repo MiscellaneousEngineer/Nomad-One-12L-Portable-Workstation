@@ -8,6 +8,9 @@ I'm currently logging my work with Hackclub as I'm trying to get a grant to make
 My aim for this project is to make an open source foundation for anyone wanting to make their own briefcase computer - basically a SFF case on steroids.
 The case is designed to be 3D printable and provides the base cooling system - Radiator, reservoir, pump, fans. The case also provides a footprint for a Mini ITX board and a GPU slot that can fit pretty large cards. It also provides footprints for two 500W HiFi DC-ATX converters from HDPLEX. The rest of the plastic case is built around these core features to provide support. A sheetmetal case can be made (included in CAD file) that the plastic case slides into, giving it a more finished look as well as superior strength. The plastic case also provides hinges to mount the lid and screen.
 
+The power supplies can be swapped out if you don't need to run it off of DC power - You can pick a small AC-ATX Psu and use that instead, you just have to edit the footprint to fit it (and swap out the XT60 connector for a IEC C13 socket and wire that to your chosen PSU). You can also run it on just one DC-ATX psu if your components fall within the power budget.
+Equally, the screen can also be swapped out for whatever you want, once again all you need to do is edit the frame to fit your screen.
+
 No CAD files yet as I'm still very actively working on the current cad model.
 
 CAD renders of Version 4
