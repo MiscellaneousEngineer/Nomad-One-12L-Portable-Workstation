@@ -26,7 +26,7 @@ CAD renders of Version 4
 
 
 
-
+Licence footnote generated using AI, proof read by me with the official licence as reference.
 ## License
 
 This project is licensed under the Creative Commons 
