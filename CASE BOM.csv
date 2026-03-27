@@ -2,13 +2,17 @@
 MOUNTING HARDWARE,,,,
 M3 * 4 Heat set insert,TBD,https://aliexpress.com/item/1005010298290044.html,2.03€,OD 4mm / Length 4mm
 M4 * 5 Heat set insert,TBD,TDB,TBD,OD 5mm / Length 5mm
+M3 * x Bolt,TBD,TBD,TBD,TBD
+M4 * x Bolt,TBD,TBD,TBD,TBD
+
+CASE ELECTRONICS,,,,
 Computer on switch, 1 ,https://aliexpress.com/item/1005007196055999.html,2.40€, Choose styles you like the best (16mm diameter) - 5V and has to be momentary
 Power supply enable buttons, 2,https://aliexpress.com/item/1005007196055999.html,2.40€, Choose styles you like the best (16mm diameter) - 12 / 24V and has to be toggle
 Power supply relay,2,https://aliexpress.com/item/4000009896816.html?,1.91€,Any 30A relay will do the job 
-
-
 500W 12v-48v DC-ATX converter,2,98.93,https://hdplex.com/hdplex-500w-hi-fi-dc-atx-power-supply-12v-48v-wide-range-voltage-input.html,Not both are nedded -  can pick  a different model depending on usage needs
+
+CASE AIO,,,,
 System Pump,1,21.59,https://aliexpress.com/item/1005006907470323.html?,RGB version available
 Radiator fans,4,6.79,https://aliexpress.com/item/1005005982757038.html?,Can be replaced with any 80*80*25mm fans
-80*320*30mm radiator,1,45.99,https://aliexpress.com/item/1005007438708836.html?, 
-80mm reservoir (Freezemod FS-620),1,9.19+shipping,https://aliexpress.com/item/1005006479384223.html?,
+80*320*30mm radiator,1,45.99,https://aliexpress.com/item/1005007438708836.html?,
+80mm reservoir (Freezemod FS-620),1,9.19+shipping,https://aliexpress.com/item/1005006479384223.html?, technically optional but reccomended
