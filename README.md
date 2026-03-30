@@ -27,6 +27,8 @@ Equally, the screen can also be swapped out for whatever you want, once again al
 The case has been designed as 3 main "modules" for ease of assembly and maintenance + decent printability. It uses heat set inserts where needed (quite a lot really) and has been designed with screew acessibility in mind.
 There is space here and there for extra things if you want, such as in the front model, with some editing you can likely integrate a USB hub - I'll likely do that to have an SD slot, if so it'll be included in the files.
 
+If you feel brave enough to build it, download the cad files (edit as needed) and 3d print all of the subframes, some will need gluing - check the CAD files, and well then assemble using CAD files. All parts needed to make the case are in the BOM.
+
 TL,DR :
 Custom suitcase style case for desktop computers.
 
