@@ -1,20 +1,37 @@
 ﻿PART,AMOUNT,PRICE,LINK,NOTE
 MOUNTING HARDWARE,,,,
-M3 * 4 Heat set insert,TBD,https://aliexpress.com/item/1005010298290044.html,2.03€,OD 4mm / Length 4mm
-M4 * 5 Heat set insert,TBD,TDB,TBD,OD 5mm / Length 5mm
-M3 * x Bolt,TBD,TBD,TBD,TBD
-M4 * x Bolt,TBD,TBD,TBD,TBD
+M3 * 4 Heat set insert,172,~2€/50,https://aliexpress.com/item/1005010298290044.html?,OD 4mm / Length 4mm
+M4 * 6 Heat set insert,8,~2.5€/30,https://aliexpress.com/item/1005010298290044.html?,OD 5mm / Length 5mm
+,,,,
+M3 * 6 Countersunk Bolt,62,~2€/50,https://aliexpress.com/item/1005007838338973.html?, Anodized ones look good on the outside of the casse
+M3 * 10 Countersunk Bolt,16,~2€/50,https://aliexpress.com/item/1005007838338973.html?,
+M3 * 6 Bolt,1,~2€/50,https://aliexpress.com/item/1005009084859054.html?,
+M3 * 8 Bolt,10,~2€/50,https://aliexpress.com/item/1005009084859054.html?,
+M3 * 10 Bolt,2,~2€/50,https://aliexpress.com/item/1005009084859054.html?,
+M3 * 12 Bolt,21,~2€/50,https://aliexpress.com/item/1005009084859054.html?,
+M3 * 16 Bolt,8,~2€/50,https://aliexpress.com/item/1005009084859054.html?,
+M3 * 20 Bolt,8,~2€/50,https://aliexpress.com/item/1005009084859054.html?,
+M3 * 28 Bolt,12,~2€/50,https://aliexpress.com/item/1005009084859054.html?, Buy 30mm if you can't find and trim
+M3 * 40 Bolt,16,~2€/50,https://aliexpress.com/item/1005009084859054.html?,
+,,,,
+M4 * 8 Bolt,8,~2€/20,https://aliexpress.com/item/1005009084859054.html?,
+M4 * 10 Bolt,4,~2€/20,https://aliexpress.com/item/1005009084859054.html?,
+M4 * 60 Bolt,2,~2€/20,https://aliexpress.com/item/1005009084859054.html?, Hinge bolts
 
-Sheetmetal,TBD,TBD,TBD,TBD
 
-#CASE ELECTRONICS,,,,
+,,,,
+Sheetmetal 500mm*500mm - 2mm thickness,1,62€ + shipping,https://aliexpress.com/item/1005008945864980.html, Any 2mm sheetmetal of sufficient size works - even salvage
+Sheetmetal 400mm*300mm - 2mm thickness,2,16€ + shipping,https://aliexpress.com/item/1005008945864980.html, 
+,,,,
+CASE ELECTRONICS,,,,
 Computer on switch, 1 ,https://aliexpress.com/item/1005007196055999.html,2.40€, Choose styles you like the best (16mm diameter) - 5V and has to be momentary
 Power supply enable buttons, 2,https://aliexpress.com/item/1005007196055999.html,2.40€, Choose styles you like the best (16mm diameter) - 12 / 24V and has to be toggle
-Power supply relay,2,https://aliexpress.com/item/4000009896816.html?,1.91€,Any 30A relay will do the job 
-500W 12v-48v DC-ATX converter,2,98.93,https://hdplex.com/hdplex-500w-hi-fi-dc-atx-power-supply-12v-48v-wide-range-voltage-input.html,Not both are nedded -  can pick  a different model depending on usage needs
-
+Power supply relay,2,https://aliexpress.com/item/4000009896816.html?,1.91€,Any 30A relay will do the job - consider SSR relays
+500W 12v-48v DC-ATX converter,2,98.93,https://hdplex.com/hdplex-500w-hi-fi-dc-atx-power-supply-12v-48v-wide-range-voltage-input.html,Not both are nedded - can also pick a different model depending on usage needs
+,,,,
 CASE AIO,,,,
 System Pump,1,21.59,https://aliexpress.com/item/1005006907470323.html?,RGB version available
 Radiator fans,4,6.79,https://aliexpress.com/item/1005005982757038.html?,Can be replaced with any 80*80*25mm fans
 80*320*30mm radiator,1,45.99,https://aliexpress.com/item/1005007438708836.html?,
 80mm reservoir (Freezemod FS-620),1,9.19+shipping,https://aliexpress.com/item/1005006479384223.html?, technically optional but highly reccomended
+41mm-69mm Adjustable length connector,1,8.39€,https://aliexpress.com/item/1005006040524552.html?, Can be replaced with hard tube and two fittings but this is more robust
