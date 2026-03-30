@@ -11,6 +11,8 @@ The case is designed to be 3D printable and provides the base cooling system - R
 The power supplies can be swapped out if you don't need to run it off of DC power - You can pick a small AC-ATX Psu and use that instead, you just have to edit the footprint to fit it (and swap out the XT60 connector for a IEC C13 socket and wire that to your chosen PSU). You can also run it on just one DC-ATX psu if your components fall within the power budget.
 Equally, the screen can also be swapped out for whatever you want, once again all you need to do is edit the frame to fit your screen.
 
+The case has been designed as 3 main "modules" for ease of assembly and maintenance + decent printability. It uses heat set inserts where needed (quite a lot really)
+
 No CAD files yet as I'm still very actively working on the current cad model.
 
 CAD renders of Version 4
