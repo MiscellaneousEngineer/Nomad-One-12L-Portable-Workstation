@@ -28,6 +28,7 @@ The case has been designed as 3 main "modules" for ease of assembly and maintena
 There is space here and there for extra things if you want, such as in the front model, with some editing you can likely integrate a USB hub - I'll likely do that to have an SD slot, if so it'll be included in the files.
 
 If you feel brave enough to build it, download the cad files (edit as needed) and 3d print all of the subframes, some will need gluing - check the CAD files, and well then assemble using CAD files. All parts needed to make the case are in the BOM.
+You will need to design your own I/O shields for your GPU and motherboard, just make sure they slot in right.
 
 TL,DR :
 Custom suitcase style case for desktop computers.
