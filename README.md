@@ -26,10 +26,12 @@ The power supplies can be swapped out if you don't need to run it off of DC powe
 Equally, the screen can also be swapped out for whatever you want, once again all you need to do is edit the frame to fit your screen (and make sure it's not large).
 
 The case has been designed as 3 main "modules" for ease of assembly and maintenance + decent printability. It uses heat set inserts where needed (quite a lot really) and has been designed with screew acessibility in mind.
-There is space here and there for extra things if you want, such as in the front model, with some editing you can likely integrate a USB hub - I'll likely do that to have an SD slot, if so it'll be included in the files.
+There is space here and there for extra things if you want, such as in the front module, with some editing you can likely integrate a USB hub - I'll likely do that to have an SD slot, if so it'll be included in the files.
 
-If you feel brave enough to build it, download the cad files (edit as needed) and 3d print all of the subframes, some will need gluing - check the CAD files, and well then assemble using CAD files. All parts needed to make the case are in the BOM.
+If you feel brave enough to build it, download the cad files (edit as needed) and 3d print all of the subframes, some will need gluing - check the CAD files, and well then assemble using CAD files. The limited wiring you have to do is included in a schematic (you'll need to adapt your keyboard to plug into the motherboard USB header pins if you don't want to run the cable to the outside.
 You will need to design your own I/O shields for your GPU and motherboard, just make sure they slot in right.
+
+All parts needed to make the case are in the BOM.
 
 TL,DR :
 Custom suitcase style case for desktop computers.
