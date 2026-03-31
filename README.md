@@ -15,6 +15,7 @@ The current version features:
   - Space for a keyboard (Fits a Keychron K1 perfectly)
   - One footprint for a 2.5" SSD
   - Space for a 320*30mm radiator
+  - A watercooling "starter pack" for your PC
 
 
 
