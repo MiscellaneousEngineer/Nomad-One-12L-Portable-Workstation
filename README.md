@@ -36,8 +36,9 @@ All parts needed to make the case are in the BOM.
 TL,DR :
 Custom suitcase style case for desktop computers.
 
+A new case with DFM in mind is in production, aiming to adress the issues in this prototype.
 
-CAD renders of Version 6 (Current, final)
+CAD renders of Version 6 (Current)
 
 <img width="2561" height="1227" alt="V3_Assembly_2026-Mar-30_06-45-58PM-000_CustomizedView14684075807" src="https://github.com/user-attachments/assets/2865ef70-c703-4ec2-b79c-ce5612db9288" />
 <img width="2561" height="1227" alt="V3_Assembly_2026-Mar-30_06-46-54PM-000_CustomizedView742209334" src="https://github.com/user-attachments/assets/669993c3-ddb8-4020-bee6-29b96db65856" />
